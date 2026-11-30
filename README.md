@@ -4,7 +4,7 @@ Meridian is an iOS 10.x Jailbreak for all 64-bit devices.
 MeridianFix is a compilation of Meridian builds with an updated bootstrap.
 
 - Uses Cydia Substrate instead of Substitute for tweak injection and compatibility (substrate build only)
-- Installs Zebra v1.1.36 instead of Cydia on initial installation
+- Installs [Melder](https://repo.k0.tel/depictions/com.koutsie.melder.html) instead of Cydia on initial installation
 - Fixes bootstrap issues with vanilla Meridian (mostly)
 
 App version (ipa): https://github.com/LukeZGD/MeridianFix/releases
